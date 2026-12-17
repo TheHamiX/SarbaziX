@@ -108,6 +108,20 @@ All data stays strictly inside your browser's localStorage. Nothing is sent to o
 پیشنهادها، گزارش باگ و Pull Requestها همیشه خوش‌آمد هستند!
 در صورت اضافه شدن فایل LICENSE، شرایط مجوز در همان فایل درج خواهد شد.
 
+⸻
+
+<h3 align="center">☕ حمایت از کار من</h3>
+
+<p align="center">
+  اگه پروژه‌هام برات مفید بوده، می‌تونی با یه قهوه ازم حمایت کنی. این حمایت کمکم می‌کنه پروژه‌های رایگان و متن‌باز رو ادامه بدم.
+</p>
+
+<p align="center">
+  <a href="https://buymeacoffee.com/thehamix" target="_blank">
+    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-thehamix-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" />
+  </a>
+</p>
+
 <div align="center">
 
 ساخته شده با ❤️ توسط TheHamiX • تلگرام: @hamixcore
