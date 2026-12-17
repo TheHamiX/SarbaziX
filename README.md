@@ -108,6 +108,19 @@ All data stays strictly inside your browser's localStorage. Nothing is sent to o
 پیشنهادها، گزارش باگ و Pull Requestها همیشه خوش‌آمد هستند!
 در صورت اضافه شدن فایل LICENSE، شرایط مجوز در همان فایل درج خواهد شد.
 
+⸻
+
+<h3 align="center">☕ حمایت از کار من</h3>
+
+<p align="center">
+  اگه پروژه‌هام برات مفید بوده، می‌تونی با رمزارز ازم حمایت کنی. ممنون!
+</p>
+
+<p align="center">
+  <b>BNB Smart Chain (BEP20)</b><br/>
+  <code>0xAA1Ecc4985f8b5060116E1438014B3fe4640d3Be</code>
+</p>
+
 <div align="center">
 
 ساخته شده با ❤️ توسط TheHamiX • تلگرام: @hamixcore
